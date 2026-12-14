@@ -209,8 +209,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="wrap">
       <div>
         <div class="status seq"><span class="dot" aria-hidden="true"></span>Open to freelance and remote work</div>
-        <h1 class="seq">I build websites that work for the people using them.</h1>
-        <p class="lead seq">I’m Ayesha, a web developer from Pakistan. I build responsive sites with React and WordPress, and I automate repeated work with n8n and Gemini.</p>
+        <h1 class="seq">\Websites and automations that work for people.</h1>
+        <p class="lead seq">I’m Ayesha, a full stack web developer from Pakistan. I build responsive sites with React and WordPress, and I automate repeated work with n8n and Gemini.</p>
         <div class="btns seq">
           <a class="btn primary" href="#projects">See my projects</a>
           <a class="btn ghost" href="resume.pdf">Download my CV</a>
@@ -221,7 +221,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <ul>
           <li><span>Role</span><span>Web developer</span></li>
           <li><span>Builds with</span><span>React, WordPress</span></li>
-          <li><span>Automates with</span><span>n8n, Gemini API</span></li>
+          <li><span>Automates with</span><span>n8n, Gemini API, PostgreSQL</span></li>
           <li><span>Published</span><span>15,000+ articles</span></li>
           <li><span>Languages</span><span>English, Urdu</span></li>
         </ul>
@@ -233,8 +233,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="wrap">
       <div class="sec-head">
         <h2 class="title">Projects</h2>
-        <p>Four things I built, and what each one does.</p>
+        <p>Five things I built, and what each one does.</p>
       </div>
+
+      <article class="card proj flip">
+        <div class="media">
+          <div class="flow" role="img" aria-label="Flow: a WordPress form submission goes to Gemini, which scores the lead, and n8n saves it, sends alerts and follows up">
+            <svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg">
+              <path class="pipe" d="M210 78 V112"/>
+              <path class="pipe" d="M210 188 V222"/>
+              <rect class="node" x="90" y="22" width="240" height="56" rx="12"/>
+              <rect class="ico" x="106" y="38" width="24" height="24" rx="6"/>
+              <text x="144" y="46">WordPress form</text><text class="sub" x="144" y="63">A new lead comes in</text>
+              <rect class="node" x="90" y="112" width="240" height="76" rx="12"/>
+              <rect class="ico" x="106" y="136" width="24" height="24" rx="12"/>
+              <text x="144" y="141">Gemini + n8n</text><text class="sub" x="144" y="158">Scores it hot, warm or cold</text>
+              <rect class="node" x="90" y="222" width="240" height="56" rx="12"/>
+              <rect class="ico" x="106" y="238" width="24" height="24" rx="6"/>
+              <text x="144" y="246">PostgreSQL + Gmail</text><text class="sub" x="144" y="263">Saved, alert, reply, follow-up</text>
+            </svg>
+          </div>
+        </div>
+        <div class="body">
+          <h3>AI Lead Management System</h3>
+          <p>A contact form on a WordPress site feeds an n8n workflow that scores each lead, saves it, and answers and follows up without anyone copying data by hand.</p>
+          <ul class="did">
+            <li>Gemini scores every lead as hot, warm or cold, and PostgreSQL keeps one row per email, so a repeat submission updates the lead instead of duplicating it.</li>
+            <li>Hot leads trigger a Gmail alert and an AI-written reply, and the prompt forbids promising prices or dates.</li>
+            <li>Leads that stay quiet get an automatic follow-up after 2 days, and a weekly report lands in my inbox every Monday.</li>
+            <li>Runs in Docker on my own machine, with test leads kept away from real emails.</li>
+          </ul>
+          <ul class="tags"><li>n8n</li><li>Gemini API</li><li>PostgreSQL</li><li>Docker</li><li>WordPress</li></ul>
+          <div class="links"><a href="https://github.com/Ayesha-rubab-08/ai-lead-management-system">View the code on GitHub</a></div>
+        </div>
+      </article>
 
       <article class="card proj">
         <div class="media">
@@ -353,7 +385,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="services">
         <div class="card service"><h3>Responsive websites</h3><p>Pages written in HTML, CSS and JavaScript or React that read well on a phone and a desktop.</p></div>
         <div class="card service"><h3>WordPress pages</h3><p>Custom themes and Elementor layouts, with headings, tags and internal links set up for SEO.</p></div>
-        <div class="card service"><h3>Automation with AI</h3><p>n8n workflows that connect Google Sheets, Gemini, Gmail and WordPress, so repeated tasks run by themselves.</p></div>
+      <div class="card service"><h3>Automation with AI</h3><p>n8n workflows that connect Google Sheets, Gemini, Gmail, PostgreSQL and WordPress, so lead handling, replies and reports run by themselves.</p></div>
       </div>
     </div>
   </section>
@@ -362,8 +394,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="wrap about">
       <div>
         <div class="sec-head" style="margin-bottom:20px"><h2 class="title">About me</h2></div>
-        <p>I build responsive websites with HTML, CSS, JavaScript and React, and I work in WordPress with Elementor. I also use n8n to connect tools like Gemini, Google Sheets and WordPress.</p>
-        <p>At My Patient Advice I published more than 15,000 articles on WordPress, so I know how a content team works inside a CMS every day. I write clearly, follow guidelines, and like turning a request into something that works.</p>
+               <p>I’m a web developer. I build responsive websites with React and WordPress, and I use n8n and Gemini to automate repeated work like lead handling, replies and reports.</p>
+        <p>At My Patient Advice I published more than 15,000 articles on WordPress, so I know how a content team works inside a CMS every day.</p>
       </div>
       <ol class="timeline" aria-label="Timeline">
         <li><strong>WordPress Content Management Specialist</strong><span>My Patient Advice, remote, 2026</span></li>
@@ -378,8 +410,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="sec-head"><h2 class="title">Skills</h2></div>
       <div class="skills">
         <div class="card skill"><h3>Web development</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript (ES6)</li><li>React.js</li><li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>Git</li><li>GitHub</li></ul></div>
-        <div class="card skill"><h3>WordPress</h3><ul class="chips"><li>Custom themes</li><li>Elementor</li><li>Elementor Pro</li><li>Rank Math</li><li>On-page SEO</li></ul></div>
-        <div class="card skill"><h3>AI and automation</h3><ul class="chips"><li>n8n</li><li>Gemini API</li><li>OpenAI</li><li>Prompt engineering</li><li>Webhooks</li><li>OAuth</li><li>Zapier</li><li>Make</li><li>Docker</li></ul></div>
+        <div class="card skill"><h3>WordPress</h3><ul class="chips"><li>Custom themes</li><li>Shopify</li><li>Elementor</li><li>Elementor Pro</li><li>Rank Math</li><li>On-page SEO</li></ul></div>
+        <div class="card skill"><h3>AI and automation</h3><ul class="chips"><li>n8n</li><li>Gemini API</li><li>PostgreSQL</li><li>OpenAI</li><li>Prompt engineering</li><li>Webhooks</li><li>OAuth</li><li>Zapier</li><li>Make</li><li>Docker</li></ul></div>
         <div class="card skill"><h3>Hosting and security</h3><ul class="chips"><li>Vercel</li><li>Cloudflare</li><li>Server management</li><li>Secure authentication</li><li>Database design</li></ul></div>
       </div>
     </div>
