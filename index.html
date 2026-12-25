@@ -233,9 +233,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="wrap">
       <div class="sec-head">
         <h2 class="title">Projects</h2>
-        <p>Five things I built, and what each one does.</p>
+        <p>Six things I built, and what each one does.</p>
       </div>
-
+      <article class="card proj">
+        <div class="media">
+          <div class="browser">
+            <div class="bar"><i></i><i></i><i></i><span>BrightSmile Dental (demo)</span></div>
+            <div class="screen">
+              <div class="skel" aria-hidden="true"><b class="h"></b><b class="w"></b><b class="m"></b><div class="row"><em></em><em></em><em></em></div><b class="s"></b></div>
+              <img src="brightsmile.png" alt="BrightSmile Dental home page" onerror="this.remove()">
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>BrightSmile Dental Booking Website</h3>
+          <p>A demo website for a dental clinic, with a custom WordPress theme and online booking that runs through n8n.</p>
+          <ul class="did">
+            <li>Built a responsive custom theme with Home, About, Services, Contact, Blog and booking pages.</li>
+            <li>Blocks double bookings for each doctor and tells the patient to choose another time.</li>
+            <li>Saves each booking to Google Sheets, emails the patient and clinic, and adds it to Google Calendar.</li>
+          </ul>
+          <ul class="tags"><li>WordPress</li><li>PHP</li><li>CSS</li><li>n8n</li><li>Google Sheets</li></ul>
+          <div class="links"><a href="https://github.com/Ayesha-rubab-08/brightsmile-dental">View the code on GitHub</a></div>
+        </div>
+      </article>
       <article class="card proj flip">
         <div class="media">
           <div class="flow" role="img" aria-label="Flow: a WordPress form submission goes to Gemini, which scores the lead, and n8n saves it, sends alerts and follows up">
